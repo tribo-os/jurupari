@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "uuid": "fcfbafef-b57c-4302-b431-c381c07decba",
+  "id": "tribo-os--fcfbafefb57c4302b431c381c07decba",
+  "nome": "Jurupari",
+  "versao": "0.1.0",
+  "categoria": "Sistema",
+  "descricao": "painel de controle experimental do Tribo OS. Prévia experimental com recursos de demonstração.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "system.dashboard"
+  ],
+  "dependencias": [],
+  "permissoes": [],
+  "tipo": "web"
+}
